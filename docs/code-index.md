@@ -4,7 +4,7 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 113 ملفاً · 11336 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> 113 ملفاً · 11341 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
 > الأكبر: index.html 555 · index.html 555 · server.py 464 · server.py 464 · database.py 408 · database.py 381 · ai_router.py 378 · ai_router.py 378
 
 ### ./
@@ -150,5 +150,5 @@
 ### tests/
 - test_core.py (74): run_all_tests
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 <!-- repomap:auto:end -->
